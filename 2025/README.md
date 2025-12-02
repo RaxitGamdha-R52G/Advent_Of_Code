@@ -1,6 +1,6 @@
 # Advent of Code 2025 — Day 1
 
-[← Back to Years](../README.md)
+[← Back to Years](../)
 
 Problem:
 - [Advent of Code — Day 1 (2025)](https://adventofcode.com/2025/day/1)
